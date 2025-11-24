@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|c:\\users\\umarinv2200\\data\\ingenieria en computacion\\5to semestre\\5cv14 compiladores - jesus mora jain\\practica2\\practica2\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|solutionrelative:practica2\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|c:\\users\\umarinv2200\\data\\ingenieria en computacion\\5to semestre\\5cv14 compiladores - jesus mora jain\\practica2\\practica2\\analizadorlexico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|solutionrelative:practica2\\analizadorlexico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|c:\\users\\umarinv2200\\data\\ingenieria en computacion\\5to semestre\\5cv14 compiladores - jesus mora jain\\practica2\\practica2\\analizadorsintactico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|solutionrelative:practica2\\analizadorsintactico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|c:\\users\\umarinv2200\\data\\ingenieria en computacion\\5to semestre\\5cv14 compiladores - jesus mora jain\\practica2\\practica2\\tablasimbolos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|solutionrelative:practica2\\tablasimbolos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|c:\\users\\umarinv2200\\data\\ingenieria en computacion\\5to semestre\\5cv14 compiladores - jesus mora jain\\practica2\\practica2\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|solutionrelative:practica2\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|c:\\users\\umarinv2200\\data\\ingenieria en computacion\\5to semestre\\5cv14 compiladores - jesus mora jain\\practica2\\practica2\\nodoast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B90E3B6-4B30-44E1-861D-444418DBCC33}|PRACTICA2\\PRACTICA2.csproj|solutionrelative:practica2\\nodoast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\Main.cs",
+              "RelativeDocumentMoniker": "PRACTICA2\\Main.cs",
+              "ToolTip": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\Main.cs",
+              "RelativeToolTip": "PRACTICA2\\Main.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T06:22:52.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\Menu.cs",
+              "RelativeDocumentMoniker": "PRACTICA2\\Menu.cs",
+              "ToolTip": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\Menu.cs",
+              "RelativeToolTip": "PRACTICA2\\Menu.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T06:23:04.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnalizadorLexico.cs",
+              "DocumentMoniker": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\AnalizadorLexico.cs",
+              "RelativeDocumentMoniker": "PRACTICA2\\AnalizadorLexico.cs",
+              "ToolTip": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\AnalizadorLexico.cs",
+              "RelativeToolTip": "PRACTICA2\\AnalizadorLexico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T06:22:31.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnalizadorSintactico.cs",
+              "DocumentMoniker": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\AnalizadorSintactico.cs",
+              "RelativeDocumentMoniker": "PRACTICA2\\AnalizadorSintactico.cs",
+              "ToolTip": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\AnalizadorSintactico.cs",
+              "RelativeToolTip": "PRACTICA2\\AnalizadorSintactico.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T06:22:44.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TablaSimbolos.cs",
+              "DocumentMoniker": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\TablaSimbolos.cs",
+              "RelativeDocumentMoniker": "PRACTICA2\\TablaSimbolos.cs",
+              "ToolTip": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\TablaSimbolos.cs",
+              "RelativeToolTip": "PRACTICA2\\TablaSimbolos.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T06:24:55.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NodoAST.cs",
+              "DocumentMoniker": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\NodoAst.cs",
+              "RelativeDocumentMoniker": "PRACTICA2\\NodoAst.cs",
+              "ToolTip": "C:\\Users\\umarinv2200\\DATA\\INGENIERIA EN COMPUTACION\\5to Semestre\\5CV14 Compiladores - JESUS MORA JAIN\\PRACTICA2\\PRACTICA2\\NodoAst.cs",
+              "RelativeToolTip": "PRACTICA2\\NodoAst.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T06:34:45.966Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

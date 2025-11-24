@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>PRACTICA2</id>
+    <version>1.0.0</version>
+    <authors>PRACTICA2</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net9.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.runtimeconfig.json" target="lib\net9.0\PRACTICA2.runtimeconfig.json" />
+    <file src="C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.dll" target="lib\net9.0\PRACTICA2.dll" />
+  </files>
+</package>

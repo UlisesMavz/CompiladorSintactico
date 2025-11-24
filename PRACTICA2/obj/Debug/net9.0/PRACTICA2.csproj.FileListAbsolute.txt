@@ -1,0 +1,28 @@
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.exe
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.deps.json
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.runtimeconfig.json
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.dll
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.pdb
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.AssemblyInfoInputs.cache
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.AssemblyInfo.cs
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.csproj.CoreCompileInputs.cache
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.dll
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\refint\PRACTICA2.dll
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.pdb
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.genruntimeconfig.cache
+C:\Users\umarinv2200\Documents\Ingeniería en Computación\5to semestre\Compiladores\PRACTICA2\PRACTICA2\obj\Debug\net9.0\ref\PRACTICA2.dll
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.exe
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.deps.json
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.runtimeconfig.json
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.dll
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\bin\Debug\net9.0\PRACTICA2.pdb
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.AssemblyInfoInputs.cache
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.AssemblyInfo.cs
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.csproj.CoreCompileInputs.cache
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.dll
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\refint\PRACTICA2.dll
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.pdb
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\PRACTICA2.genruntimeconfig.cache
+C:\Users\umarinv2200\DATA\INGENIERIA EN COMPUTACION\5to semestre\5CV14 Compiladores - JESUS MORA JAIN\PRACTICA2\PRACTICA2\obj\Debug\net9.0\ref\PRACTICA2.dll
